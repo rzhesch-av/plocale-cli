@@ -1,0 +1,12 @@
+{
+  "name": "plocale-cli",
+  "version": "0.1.0",
+  "description": "Detect mixed-language prompt files and list lines by script.",
+  "type": "module",
+  "author": "Elin Bergstrom",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
